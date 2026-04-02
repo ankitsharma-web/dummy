@@ -2,7 +2,7 @@
 
 ini_set('display_errors', 1);
 error_reporting(E_ALL);
-
+echo "<h2>Dummy PDF/Image Generation Script</h2>";
 include "/html/var/www/html/mount_points_config.php";
 require_once('/html/var/www/html/services/script/dummypdfgenerate/TCPDF-main/tcpdf.php'); // Manual TCPDF include
 
